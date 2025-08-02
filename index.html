@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AayushCode Login</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="particle-bg" id="particleBg"></div>
+
+    <div class="container">
+        <div class="header">
+            <h1>AayushCode</h1>
+            <div class="nav">
+                <a href="#">Home</a>
+                <a href="#">Shorts</a>
+                <a href="#">Subscriptions</a>
+                <a href="#">You</a>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <!-- Login Form -->
+            <div class="form-wrapper active" id="loginForm">
+                <div class="form-animation">
+                    <h2>Welcome Back!</h2>
+                    <p class="greeting">Hope you and your family have a great day</p>
+                    
+                    <form>
+                        <div class="input-group">
+                            <input type="text" id="loginUsername" required>
+                            <label for="loginUsername">Username</label>
+                            <span class="error-message">Please fill in this field</span>
+                        </div>
+                        
+                        <div class="input-group">
+                            <input type="password" id="loginPassword" required>
+                            <label for="loginPassword">Password</label>
+                        </div>
+                        
+                        <button type="submit" class="btn-login">
+                            <span class="btn-text">Login</span>
+                            <div class="btn-wave"></div>
+                        </button>
+                        
+                        <div class="switch-form">
+                            Don't have an account? <a href="#" id="showSignup">Sign Up</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Signup Form -->
+            <div class="form-wrapper" id="signupForm">
+                <div class="form-animation">
+                    <h2>Create Account</h2>
+                    
+                    <form>
+                        <div class="input-group">
+                            <input type="text" id="signupUsername" required>
+                            <label for="signupUsername">Username</label>
+                        </div>
+                        
+                        <div class="input-group">
+                            <input type="email" id="signupEmail" required>
+                            <label for="signupEmail">Email</label>
+                        </div>
+                        
+                        <div class="input-group">
+                            <input type="password" id="signupPassword" required>
+                            <label for="signupPassword">Password</label>
+                        </div>
+                        
+                        <div class="input-group">
+                            <input type="password" id="signupConfirmPassword" required>
+                            <label for="signupConfirmPassword">Confirm Password</label>
+                        </div>
+                        
+                        <button type="submit" class="btn-signup">
+                            <span class="btn-text">Register</span>
+                            <div class="btn-wave"></div>
+                        </button>
+                        
+                        <div class="switch-form">
+                            Already have an account? <a href="#" id="showLogin">Login</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="social-section">
+            <button class="social-btn remix-btn">
+                <i class="fas fa-random"></i> Remix
+            </button>
+            <button class="social-btn share-btn">
+                <i class="fas fa-share-alt"></i> Share
+            </button>
+            <div class="comment-box">
+                <p class="comment-text">Woaah 💷 wanna try that too, where's the link plz</p>
+                <span class="channel-name">@Aayush_Codez330</span>
+                <button class="subscribe-btn">
+                    <span>Subscribe</span>
+                    <i class="fas fa-bell"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
